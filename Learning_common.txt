@@ -1,0 +1,57 @@
+
+Build & Deploy a Production-Ready Patient Management System with Microservices: Java Spring Boot AWS
+====================================================================================================
+
+https://www.jetbrains.com/store/redeem/
+https://github.com/chrisblakely01/java-spring-microservices/blob/main/patient-service/src/main/resources/data.sql
+https://springdoc.org/
+https://www.base64decode.org/
+
+http://localhost:4000/v3/api-docs   --swagger api docs
+
+
+spring.jpa.database-platform=org.hibernate.dialect.H2Dialect
+
+
+SPRING_DATASOURCE_PASSWORD=password;
+ SPRING_DATASOURCE_URL=jdbc:postgresql://patient-service-db:5432/db;
+ SPRING_DATASOURCE_USERNAME=admin_user;
+ SPRING_JPA_HIBERNATE_DDL_AUTO=update;
+ SPRING_SQL_INIT_MODE=always;
+ BILLING_SERVICE_ADDRESS=billing-service;
+ BILLING_SERVICE_GRPC_PORT=9001
+
+
+POSTGRES_USER=admin_user;
+ POSTGRES_PASSWORD=password;
+ POSTGRES_DB=db
+ 
+ #kafka
+ ------
+ KAFKA_CFG_ADVERTISED_LISTENERS=PLAINTEXT://kafka:9092,EXTERNAL://localhost:9094;
+ KAFKA_CFG_CONTROLLER_LISTENER_NAMES=CONTROLLER;
+ KAFKA_CFG_CONTROLLER_QUORUM_VOTERS=0@kafka:9093;
+ KAFKA_CFG_LISTENER_SECURITY_PROTOCOL_MAP=CONTROLLER:PLAINTEXT,EXTERNAL:PLAINTEXT,PLAINTEXT:PLAINTEXT;
+ KAFKA_CFG_LISTENERS=PLAINTEXT://:9092,CONTROLLER://:9093,EXTERNAL://:9094;KAFKA_CFG_NODE_ID=0;KAFKA_CFG_PROCESS_ROLES=controller,broker
+ 
+ 
+ BILLING_SERVICE_ADDRESS=billing-service; BILLING_SERVICE_GRPC_PORT=9001; SPRING_DATASOURCE_PASSWORD=password; SPRING_DATASOURCE_URL=jdbc:postgresql://patient-service-db:5432/db; SPRING_DATASOURCE_USERNAME=admin_user; SPRING_JPA_HIBERNATE_DDL_AUTO=update; SPRING_SQL_INIT_MODE=always;
+ SPRING_KAFKA_BOOTSTRAP_SERVERS=kafka:9002
+ BILLING_SERVICE_ADDRESS=billing-service; BILLING_SERVICE_GRPC_PORT=9001; SPRING_DATASOURCE_PASSWORD=password; SPRING_DATASOURCE_URL=jdbc:postgresql://patient-service-db:5432/db; SPRING_DATASOURCE_USERNAME=admin_user; SPRING_JPA_HIBERNATE_DDL_AUTO=update; SPRING_SQL_INIT_MODE=always;
+ SPRING_KAFKA_BOOTSTRAP_SERVERS=kafka:9002
+
+
+
+#postgres installation on local system
+------------------------------------
+Installation Directory: C:\Program Files\PostgreSQL\17
+Server Installation Directory: C:\Program Files\PostgreSQL\17
+Data Directory: C:\Program Files\PostgreSQL\17\data
+Database Port: 5433
+Database Superuser: postgres
+Operating System Account: NT AUTHORITY\NetworkService
+Database Service: postgresql-x64-17
+Command Line Tools Installation Directory: C:\Program Files\PostgreSQL\17
+pgAdmin4 Installation Directory: C:\Program Files\PostgreSQL\17\pgAdmin 4
+Stack Builder Installation Directory: C:\Program Files\PostgreSQL\17
+Installation Log: C:\Users\tamngh\AppData\Local\Temp\install-postgresql.log

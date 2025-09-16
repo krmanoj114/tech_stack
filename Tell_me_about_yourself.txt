@@ -1,0 +1,21 @@
+"Hi, I’m Manoj Kumar, currently working as a Technical Architect with a strong background in engineering and solution design. 
+Over the past few years, I’ve led the architecture and implementation of scalable, secure, and high-performance systems, 
+primarily in the financial services domain. My role involves collaborating with cross-functional teams to define technical strategies, 
+evaluate emerging technologies, and ensure alignment with business goals.
+
+I specialize in microservices architecture, cloud-native development (primarily on Azure and AWS), 
+and applying design principles like SOLID and DDD to build maintainable systems.
+ I’ve also played a key role in modernizing legacy applications, introducing CI/CD pipelines, and improving system observability.
+
+I’m passionate about mentoring teams, driving engineering excellence, and continuously learning to stay ahead of the curve. Currently, 
+I report to Sushil Kumar at Santander and work closely with leadership to deliver enterprise-grade solutions that are both innovative 
+and reliable.
+
+Outside of work, I enjoy exploring new tech trends and contributing to architectural forums and internal knowledge-sharing sessions."
+
+🔧 Tips to Customize:
+Add specific achievements (e.g., “led migration of X system to cloud, reducing costs by Y%”).
+Mention certifications (e.g., AWS Certified Solutions Architect, TOGAF).
+Highlight leadership or mentoring experience.
+Tailor to the job description if you're preparing for an interview.
+Would you like help refining this for a specific company or role you're targeting?

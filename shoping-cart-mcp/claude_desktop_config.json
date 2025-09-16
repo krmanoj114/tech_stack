@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "shopping-cart-server": {
+      "command": "java",
+      "args": [
+        "-jar",
+        "D://NewStart//ai-mcp//shoping-cart-mcp//target//shopping-cart-server.jar"
+      ]
+    }
+  }
+}

@@ -1,0 +1,71 @@
+Kubernetes
+==========
+https://kubernetes.io/docs/tasks/tools/install-kubectl-windows/
+
+https://minikube.sigs.k8s.io/docs/start/?arch=%2Fwindows%2Fx86-64%2Fstable%2F.exe+download
+
+Rename the downloaded minikube-windows-amd64 to minikube.exe
+
+minikube version
+  --minikube version: v1.36.0
+    commit: f8f52f5de11fc6ad8244afac475e1d0f96841df1-dirty
+
+#To start minikube
+=================
+#To start minikue with docker driver
+minikube start --driver=docker
+
+#Minikube status
+minikube status
+
+#Environmet
+minikube docker-env
+
+#To list the docker images
+docker images
+
+#Create docker image
+docker build -t springboot-k8s-demo:1.0 .
+
+
+
+==========================
+kubectl cluster-info
+kubectl get nodes
+
+#Deployment command
+kubectl create deployment spring-boot-k8s --image=springboot-k8s-demo:1.0 --port=8080
+kubectl expose deployment spring-boot-k8s --type=loadBalancer --port=8080
+
+minikube service spring-boot-k8s
+
+
+
+
+
+
+=====
+
+
+C:\Program Files\ojdkbuild\java-1.8.0-openjdk-1.8.0.242-1
+
+D:\NewStart\software\jdk-21.0.5
+
+
+minikube start --driver=docker \
+  --docker-env HTTP_PROXY=http://your.proxy:port \
+  --docker-env HTTPS_PROXY=http://your.proxy:port \
+  --docker-env NO_PROXY=localhost,127.0.0.1
+
+
+Exiting due to K8S_APISERVER_MISSING: wait 6m0s for node: wait for apiserver proc: apiserver process never appeared
+* Suggestion: Check that the provided apiserver flags are valid, and that SELinux is disabled
+* Related issues:
+  - https://github.com/kubernetes/minikube/issues/4536
+  - https://github.com/kubernetes/minikube/issues/6014
+  
+  
+  
+  D:\software\ideaIC-2022.2.4.win\bin\idea64.exe
+  
+  https://github.com/argoproj/argo-cd/blob/master/.github/workflows/codeql.yml
